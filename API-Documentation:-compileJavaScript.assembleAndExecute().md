@@ -16,8 +16,8 @@ The result of splitting `CSV` (parameter) at commas
 ### Type
 Array
 ## Parameters
-### `CSV`
+### `URLArray`
 #### Description
-The list of URLs, including `"http://"` and `"https://"`, separated by commas with no spaces, to be compiled into JavaScript code and opened
+The array of URLs, including `"http://"` and `"https://"` to be compiled into JavaScript code and opened
 #### Type
-`String`, required
+`Object`, required
