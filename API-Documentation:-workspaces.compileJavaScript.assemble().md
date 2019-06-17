@@ -5,7 +5,7 @@
 Compiles JavaScript code from a string of URLs in comma separated values (CSV) format
 ## Access Method
 ```javascript
-bookmarklets.workspaces.compileJavaScriptFromCSV.assemble(CSV)
+bookmarklets.workspaces.compileJavaScript.assemble(URLArray)
 ```
 ## Other Information
 *No content*
@@ -16,8 +16,8 @@ JavaScript code that opens the URLs listed in CSV format from the `CSV` paramete
 ### Type
 String
 ## Parameters
-### `CSV`
+### `URLArray`
 #### Description
-The list of URLs, including `"http://"` and `"https://"`, separated by commas with no spaces, to be compiled into JavaScript code
+The array of URLs, including `"http://"` and `"https://"` to be compiled into JavaScript code
 #### Type
-`String`, required
+`Object`, required
