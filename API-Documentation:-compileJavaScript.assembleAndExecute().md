@@ -2,7 +2,7 @@
 ## Supported Versions
 1.0.0+ with *inBrowser.js*
 ## Purpose
-Compiles JavaScript code from a string of URLs in comma separated values (CSV) format and executes it; does not return resulting code
+Compiles JavaScript code from an array of URLs and executes it; does not return resulting code
 ## Access Method
 ```javascript
 bookmarklets.workspaces.compileJavaScriptFromCSV.assembleAndExecute(CSV)
@@ -11,10 +11,8 @@ bookmarklets.workspaces.compileJavaScriptFromCSV.assembleAndExecute(CSV)
 *No content*
 # Details
 ## Return Value
-### Description
-The result of splitting `CSV` (parameter) at commas
 ### Type
-Array
+Undefined
 ## Parameters
 ### `URLArray`
 #### Description
