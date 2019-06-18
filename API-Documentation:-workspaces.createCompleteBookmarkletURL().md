@@ -2,7 +2,7 @@
 ## Supported Versions
 1.0.0+
 ## Purpose
-Creates a complete bookmarklet URL from an array of URL and, optionally, a workpsace title
+Creates a complete bookmarklet URLs from an array of URL and, optionally, a workpsace title
 ## Access Method
 ```javascript
 bookmarklets.workspaces.createCompleteBookmarkletURL(URLArray, workspaceTitle)
@@ -16,7 +16,7 @@ The complete bookmarklet URL created from an array of URLs, with code for a conf
 ### Type
 String
 ## Parameters
-### `CSV`
+### `URLArray`
 #### Description
 The array of URLs separated by commas with no spaces, to be compiled into a bookmarklet URL
 #### Type
