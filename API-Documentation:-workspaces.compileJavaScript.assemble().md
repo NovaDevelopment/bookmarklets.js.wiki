@@ -2,7 +2,7 @@
 ## Supported Versions
 1.0.0+
 ## Purpose
-Compiles JavaScript code from a string of URLs in comma separated values (CSV) format
+Compiles JavaScript code from an array of URLs
 ## Access Method
 ```javascript
 bookmarklets.workspaces.compileJavaScript.assemble(URLArray)
